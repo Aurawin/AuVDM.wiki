@@ -6,4 +6,4 @@ There are a number of Apps already included right out of the box.  We included a
 
 AuVDM is a social computing project which means developers have a framework that enables end-user connection applications developed here.
 
-AuVDM is also a Content Management System.  You can enable users to enter domain level content.
+AuVDM is also a Content Management System.  You can enable users to manage domain level content and apps.
